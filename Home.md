@@ -6,4 +6,4 @@ Documentation for the programs for the ARC Teams will be posted
      
 
 ## Team Thunder
-     link:http://github.com/[Team Thunder]
+     [Team Thunder] (http://github.com/)
