@@ -1,1 +1,0 @@
-ARC Thunder -- 5273
