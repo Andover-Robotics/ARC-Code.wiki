@@ -6,4 +6,4 @@ Documentation for the programs for the ARC Teams will be posted
      
 
 ## Team Thunder
-     [Thunder](https://github.com/Andover-Robotics/ARC-Code/wiki/Thunder)
+     [Thunder](https://www.github.com/Andover-Robotics/ARC-Code/wiki/Thunder)
