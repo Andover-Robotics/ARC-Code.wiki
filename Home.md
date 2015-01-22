@@ -6,4 +6,4 @@ Documentation for the programs for the ARC Teams will be posted
      
 
 ## Team Thunder
-     [Thunder](Thunder)
+     [[Thunder|Thunder]]
